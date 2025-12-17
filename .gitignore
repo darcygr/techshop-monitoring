@@ -1,0 +1,18 @@
+# Node
+node_modules/
+npm-debug.log
+
+# Docker
+*.log
+.env
+
+# Volumes locaux
+postgres-data/
+prometheus-data/
+grafana-data/
+loki-data/
+alertmanager-data/
+
+# OS
+.DS_Store
+:!
